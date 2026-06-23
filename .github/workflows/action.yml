@@ -1,0 +1,14 @@
+name: Hello Workflow
+
+on: [push]
+
+jobs:
+  run-python:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Python file
+        run: python hello.py
